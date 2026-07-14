@@ -13,7 +13,7 @@
 
 **Resultado Esperado:** O comportamento correto exigido pela regra (ex: O sistema deve lançar a exceção LimiteBolsistasExcedidoException e não salvar o 5º membro).
 
-### EXEMPLO
+## EXEMPLO
 
 **ID:** CT-01
 
