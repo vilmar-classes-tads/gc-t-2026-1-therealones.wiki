@@ -19,6 +19,6 @@
 * Titulação: Doutorado
 
 | Passo  | Ação/Passos | Resultado Esperado |
-| ------ | ----------- | ------------------ |
+| :------ | :----------- | :------------------ |
 |1       | Usuário preenche os dados obrigatórios do sistema. | Os dados são preenchidos. |
 |2       | O usuário clica no botão cadastrar | O sistema valida as informações, realiza o cadastro, informa que "o cadastro foi realizado com sucesso" e redireciona para a página de login. |
