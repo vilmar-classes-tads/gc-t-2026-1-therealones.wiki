@@ -17,7 +17,7 @@
 * Área de Formação: Ciência da Computação
 * Titulação: Doutorado
 
-| Passo || Ação/Passos || Resultado Esperado |
-| :---- || :---------- || :----------------- |
-| 1     || Usuário preenche os dados obrigatórios do sistema com o CPF vazio. || Os dados são preenchidos. |
-| 2     || O usuário clica no botão cadastrar || O sistema valida as informações, não realiza o cadastro, informa que "o cadastro não foi realizado, CPF é obrigatório!" e fica na página de cadastro. |
+| Passo | Ação/Passos || Resultado Esperado |
+| :---- | :---------- || :----------------- |
+| 1     | Usuário preenche os dados obrigatórios do sistema com o CPF vazio. || Os dados são preenchidos. |
+| 2     | O usuário clica no botão cadastrar | O sistema valida as informações, não realiza o cadastro, informa que "o cadastro não foi realizado, CPF é obrigatório!" e fica na página de cadastro. |
