@@ -1,5 +1,3 @@
-# Casos de Teste ‐ Issue 0 ‐ CT01
-
 **ID**: CT-01
 
 **Título** Tentativa de cadastro de servidor com dados válidos
