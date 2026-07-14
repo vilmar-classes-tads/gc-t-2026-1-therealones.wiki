@@ -18,5 +18,6 @@
 * Titulação: Doutorado
 
 | Passo | Ação/Passos | Resultado Esperado |
+| :---- | :---------- | :----------------- |
 | 1     | Usuário preenche os dados obrigatórios do sistema com o Nome vazio. | Os dados são preenchidos. |
 | 2     | O usuário clica no botão cadastrar | O sistema valida as informações, não realiza o cadastro, informa que "o cadastro não foi realizado, Nome é obrigatório!" e fica na página de cadastro. |
