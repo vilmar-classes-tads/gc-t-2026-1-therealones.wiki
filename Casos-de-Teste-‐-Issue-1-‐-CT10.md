@@ -20,4 +20,4 @@
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
 | 1     | Administrador preenche os dados do edital informando uma data de início de submissão posterior à data de fim. | Os dados são preenchidos. |
-| 2     | O Administrador clica no botão salvar/cadastrar. | O sistema valida as informações, não realiza o cadastro, informa que "Período inválido: a data inicial não pode ser depois da data final.", mantém os dados e fica na página de cadastro. |
+| 2     | O Administrador clica no botão salvar. | O sistema valida as informações, não realiza o cadastro, informa que "Período inválido: a data inicial não pode ser depois da data final.", mantém os dados e fica na página de cadastro. |
