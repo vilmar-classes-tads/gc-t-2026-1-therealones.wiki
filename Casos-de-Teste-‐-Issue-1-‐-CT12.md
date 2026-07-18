@@ -22,4 +22,4 @@
 | :---- | :---------- | :----------------- |
 | 1     | Administrador clica na ação de editar do edital desejado. | O sistema abre a tela de edição preenchida com os dados antigos do edital. |
 | 2     | Administrador altera o título e estende os prazos de submissão e avaliação com datas válidas. | Os campos são modificados. |
-| 3     | Administrador clica no botão salvar/atualizar. | O sistema valida as alterações, atualiza o edital, informa que "edital atualizado com sucesso" e redireciona para a página de listagem exibindo as informações atualizadas. |
+| 3     | Administrador clica no botão salvar. | O sistema valida as alterações, atualiza o edital, informa que "edital atualizado com sucesso" e redireciona para a página de listagem exibindo as informações atualizadas. |
