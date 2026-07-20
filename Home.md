@@ -21,3 +21,4 @@ Links diretos para os Casos de teste:
 16. [CT16 - Edição de projetos já submetidos com o status de correção](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT16)
 ### Issue 4
 21. [CT21 - Visualizar todos os projetos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT21)
+22. [CT22 - Visualizar por filtro](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT22)
