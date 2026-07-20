@@ -1,18 +1,21 @@
 ID: CT-17
 
-**Título:** Remover membro existente da equipe.
+**Título:** Adicionar membro da equipe com dados válidos.
 
 **Pré-condições:**
 
 * O sistema deve estar acessível.
-* O usuário está na tela de gerenciamento de "Equipe".
-* Existir pelo menos um membro previamente cadastrado no projeto.
+* O usuário está autenticado e na tela da aba "Equipe".
 
 **Dados:**
 
-* Seleção do membro a ser removido
+* Nome
+* CPF
+* Função
+* Carga Horária (CH)
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
-| 1     | O usuário localiza o membro desejado na listagem e clica no botão "Remover". | O sistema exibe uma caixa de confirmação para a remoção do membro. |
-| 2     | O usuário confirma a ação de remoção. | O sistema remove o registro, confirma que "Membro removido com sucesso" e atualiza a lista. |
+| 1     | O usuário clica no botão "Adicionar Membro". | O formulário de cadastro do membro é exibido. |
+| 2     | O usuário preenche Nome, CPF, Função e Carga Horária (CH) com informações válidas. | Os dados são preenchidos corretamente nos campos. |
+| 3     | O usuário clica no botão "Salvar". | O sistema valida as informações, confirma e exibe a mensagem "Membro adicionado com sucesso", listando o novo membro na equipe. |
