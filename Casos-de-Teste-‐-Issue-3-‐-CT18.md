@@ -1,16 +1,18 @@
-# CT18 - Remover membro existente da equipe
+ID: CT-18
 
-| Campo | Conteúdo |
-| :--- | :--- |
-| *ID* | CT02 |
-| *Título* | Remover membro existente da equipe |
-| *Pré-condições* | Usuário autenticado; existir ao menos 1 membro já cadastrado na equipe |
-| *Dados de Entrada* | Membro selecionado: "João Silva" |
+**Título:** Remover membro existente da equipe.
 
-### Passos da Ação
+**Pré-condições:**
 
-| Passo | Ação | Resultado Esperado |
-| :--- | :--- | :--- |
-| 1 | Acessar a aba "Equipe" do projeto. | A lista de membros da equipe é exibida. |
-| 2 | Localizar o membro "João Silva" e clicar no botão "Remover". | O sistema solicita confirmação da remoção. |
-| 3 | Confirmar a remoção no alerta exibido. | O sistema exibe a mensagem "Membro removido com sucesso" e exclui o registro da lista. |
+* O sistema deve estar acessível.
+* O usuário está na tela de gerenciamento de "Equipe".
+* Existir pelo menos um membro previamente cadastrado no projeto.
+
+**Dados:**
+
+* Seleção do membro a ser removido
+
+| Passo | Ação/Passos | Resultado Esperado |
+| :---- | :---------- | :----------------- |
+| 1     | O usuário localiza o membro desejado na listagem e clica no botão "Remover". | O sistema exibe uma caixa de confirmação para a remoção do membro. |
+| 2     | O usuário confirma a ação de remoção. | O sistema remove o registro, confirma que "Membro removido com sucesso" e atualiza a lista. |
