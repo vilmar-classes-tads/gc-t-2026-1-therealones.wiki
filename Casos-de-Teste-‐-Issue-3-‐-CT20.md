@@ -1,15 +1,18 @@
-# CT20 - Tentar adicionar o 5º plano de trabalho (Análise de Valor Limite - Excedido)
+ID: CT-20
 
-| Campo | Conteúdo |
-| :--- | :--- |
-| *ID* | CT04 |
-| *Título* | Bloqueio ao tentar ultrapassar o limite de 4 planos de trabalho |
-| *Pré-condições* | Usuário autenticado; o projeto já possui exatamente 4 planos de trabalho cadastrados |
-| *Dados de Entrada* | Título do Plano: "Plano de Testes Extra" |
+**Título:** Tentativa de adicionar o 5º plano de trabalho excedendo o limite da regra de negócio.
 
-### Passos da Ação
+**Pré-condições:**
 
-| Passo | Ação | Resultado Esperado |
-| :--- | :--- | :--- |
-| 1 | Acessar a aba "Planos de Trabalho". | A lista com os 4 planos cadastrados é exibida. |
-| 2 | Observar o botão "Adicionar Plano de Trabalho" ou tentar acioná-lo. | O botão está desabilitado ou, ao tentar salvar um 5º plano, o sistema bloqueia e exibe a mensagem: "Limite máximo de 4 planos de trabalho atingido". |
+* O sistema deve estar acessível.
+* O usuário está na tela de "Planos de Trabalho".
+* O projeto já possui o limite máximo de 4 planos de trabalho cadastrados.
+
+**Dados:**
+
+* Título do Plano
+* Tipo
+
+| Passo | Ação/Passos | Resultado Esperado |
+| :---- | :---------- | :----------------- |
+| 1     | O usuário tenta acionar a adição do 5º plano de trabalho. | O sistema bloqueia a ação (botão desabilitado) ou exibe a mensagem de erro "Limite máximo de 4 planos de trabalho já atingido". |
