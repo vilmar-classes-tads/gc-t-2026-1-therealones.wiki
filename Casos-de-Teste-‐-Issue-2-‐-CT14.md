@@ -1,6 +1,7 @@
 ID: CT-14
 
 **Título:** Permitir que coordenadores submetam novos projetos com dados válidos
+
 **Pré-condições:**
 
 * O sistema deve estar acessível.
