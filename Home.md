@@ -29,3 +29,4 @@ Links diretos para os Casos de teste:
 22. [CT22 - Visualizar todos os projetos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT21)
 23. [CT23 - Visualizar por filtro](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT22)
 24. [CT24 - Visualização do Gestor/Diretor](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/issues/5)
+25. [CT25 - Download de arquivos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT25)
