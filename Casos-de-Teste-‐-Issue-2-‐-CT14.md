@@ -16,6 +16,7 @@ ID: CT-14
 * Área Temática
 * Campus
 * Seleção de ODS
+* Aceitar termos de compromisso
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
