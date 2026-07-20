@@ -14,4 +14,4 @@
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
-| 1     | Administrador navega até a página de listagem de editais na área administrativa. | O sistema carrega a tela e exibe uma lista contendo todos os editais cadastrados, apresentando os campos título, número,aAno, datas de submissão e datas de avaliação correspondentes. |
+| 1     | Administrador navega até a página de listagem de editais na área administrativa. | O sistema carrega a tela e exibe uma lista contendo todos os editais cadastrados, apresentando os campos título, número, Ano, datas de submissão e datas de avaliação correspondentes. |
