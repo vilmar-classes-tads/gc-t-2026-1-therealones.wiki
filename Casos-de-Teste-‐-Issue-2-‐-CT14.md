@@ -20,4 +20,4 @@ ID: CT-14
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
 | 1     | Usuário preenche todos os campos obrigatórios e opcionais do formulário. | Os dados são preenchidos. |
-| 2     | O usuário clica no botão cadastrar | O sistema valida as informações, confirma e informa que "o cadastro foi realizado com sucesso"|
+| 2     | O usuário clica no botão cadastrar | O sistema valida as informações, confirmar e informa que "o cadastro foi realizado com sucesso"|
