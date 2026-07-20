@@ -1,7 +1,6 @@
 ID: CT-14
 
-**Título:** Permitir que coordenadores submetam novos projetos ou editem rascunhos
-
+**Título:** Permitir que coordenadores submetam novos projetos com dados válidos
 **Pré-condições:**
 
 * O sistema deve estar acessível.
@@ -13,7 +12,7 @@ ID: CT-14
 * Título
 * Resumo
 * Palavra chave
-*  Público-alvo 
+* Público-alvo 
 * Área Temática
 * Campus
 * Seleção de ODS
