@@ -4,8 +4,8 @@ id: CT-22
 
 **Pré-condições:**
 
-O sistema deve estar acessível.
-O usuário está na tela de visualização.
+* O sistema deve estar acessível.
+* O usuário está na tela de visualização.
 
 **Dados**
 
