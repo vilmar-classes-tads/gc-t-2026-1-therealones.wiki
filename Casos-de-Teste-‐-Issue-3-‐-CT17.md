@@ -1,15 +1,18 @@
-| Campo | Conteúdo |
-| :--- | :--- |
-| *ID* | CT07 |
-| *Título* | Adicionar membro da equipe com dados válidos |
-| *Pré-condições* | Usuário autenticado com permissão de gestor e na tela do projeto |
-| *Dados de Entrada* | Nome: "João Silva", CPF: "123.456.789-00", Função: "Bolsista", CH: "20h" |
+ID: CT-17
 
-### Passos da Ação
+**Título:** Remover membro existente da equipe.
 
-| Passo | Ação | Resultado Esperado |
-| :--- | :--- | :--- |
-| 1 | Acessar a aba "Equipe" do projeto. | A tela de gerenciamento da equipe é exibida. |
-| 2 | Clicar no botão "Adicionar Membro". | O formulário de inclusão de membro é aberto. |
-| 3 | Preencher os campos: Nome, CPF, Função e Carga Horária (CH) com dados válidos. | Os campos são preenchidos corretamente. |
-| 4 | Clicar em "Salvar". | O sistema exibe mensagem "Membro adicionado com sucesso" e o membro aparece na listagem da equipe. |
+**Pré-condições:**
+
+* O sistema deve estar acessível.
+* O usuário está na tela de gerenciamento de "Equipe".
+* Existir pelo menos um membro previamente cadastrado no projeto.
+
+**Dados:**
+
+* Seleção do membro a ser removido
+
+| Passo | Ação/Passos | Resultado Esperado |
+| :---- | :---------- | :----------------- |
+| 1     | O usuário localiza o membro desejado na listagem e clica no botão "Remover". | O sistema exibe uma caixa de confirmação para a remoção do membro. |
+| 2     | O usuário confirma a ação de remoção. | O sistema remove o registro, confirma que "Membro removido com sucesso" e atualiza a lista. |
