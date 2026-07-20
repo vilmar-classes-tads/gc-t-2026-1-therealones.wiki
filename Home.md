@@ -13,5 +13,6 @@ Links diretos para os Casos de teste:
 11. [CT11 - Tentativa de cadastro de edital com data de avaliação inválida](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT11)
 12. [CT12 -  Edição de edital com sucesso](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT12)
 13. [CT13 - Listagem de editais na área administrativa](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT13)
+14. [CT14 -  Permitir que coordenadores submetam novos projetos ou editem rascunhos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT14)
 
 
