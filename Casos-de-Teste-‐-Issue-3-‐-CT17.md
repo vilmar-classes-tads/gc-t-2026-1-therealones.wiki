@@ -1,6 +1,6 @@
 | Campo | Conteúdo |
 | :--- | :--- |
-| *ID* | CT01 |
+| *ID* | CT07 |
 | *Título* | Adicionar membro da equipe com dados válidos |
 | *Pré-condições* | Usuário autenticado com permissão de gestor e na tela do projeto |
 | *Dados de Entrada* | Nome: "João Silva", CPF: "123.456.789-00", Função: "Bolsista", CH: "20h" |
