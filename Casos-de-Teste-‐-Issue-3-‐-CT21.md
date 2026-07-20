@@ -1,15 +1,16 @@
-# CT21 - Tentar adicionar membro sem preencher campos obrigatórios
+ID: CT-21
 
-| Campo | Conteúdo |
-| :--- | :--- |
-| *ID* | CT05 |
-| *Título* | Validação de campos obrigatórios ao cadastrar membro |
-| *Pré-condições* | Usuário autenticado na tela do formulário de membros |
-| *Dados de Entrada* | Nome: "" (Vazio), CPF: "" (Vazio), Função: "Voluntário", CH: "" (Vazio) |
+**Título:** Validação de campos obrigatórios ao adicionar membro da equipe.
 
-### Passos da Ação
+**Pré-condições:**
 
-| Passo | Ação | Resultado Esperado |
-| :--- | :--- | :--- |
-| 1 | Acessar a aba "Equipe" e clicar em "Adicionar Membro". | O formulário de adição é exibido. |
-| 2 | Deixar os campos obrigatórios (Nome, CPF, CH) em branco e clicar em "Salvar". | O formulário não é enviado e o sistema destaca os campos com mensagens de alerta de preenchimento obrigatório. |
+* O sistema deve estar acessível.
+* O usuário está na tela/modal de cadastro de membros da equipe.
+
+**Dados:**
+
+* Campos Nome, CPF e CH em branco (vazio)
+
+| Passo | Ação/Passos | Resultado Esperado |
+| :---- | :---------- | :----------------- |
+| 1     | O usuário clica no botão "Salvar" sem preencher os campos obrigatórios (Nome, CPF e CH). | O sistema impede o envio do formulário e destaca os campos obrigatórios não preenchidos com alertas visual/mensagem. |
