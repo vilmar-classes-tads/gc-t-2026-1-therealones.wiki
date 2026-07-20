@@ -5,7 +5,7 @@ ID: CT-15
 **Pré-condições:**
 
 * O sistema deve estar acessível.
-* O usuário está na tela de submissão.
+* O usuário está na tela de visualização de projetos.
 * Não possuir projeto com os dados de teste.
 
 **Dados:**
@@ -14,4 +14,4 @@ ID: CT-15
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
-| 1     | O usuário clica no botão de projetos já submetidos | Apenas visualizar os projetos já submetidos |
+| 1     | O usuário clica no botão de editar projeto | O sistema bloqueia todas as edições em projetos com status diferente de correção |
