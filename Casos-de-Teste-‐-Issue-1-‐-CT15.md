@@ -1,6 +1,6 @@
 **ID:** CT-15
 
-**Título:** Tentativa de cadastro de edital com data de submissão inválida
+**Título:** Tentativa de cadastro de edital com data de inicial da submissão depois da data final
 
 **Pré-condições:**
 
