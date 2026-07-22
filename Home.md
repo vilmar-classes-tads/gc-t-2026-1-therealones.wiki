@@ -16,8 +16,8 @@ Links diretos para os Casos de teste:
 13. [CT13 - Cadastro de servidor com sucesso preenchendo campos opcionais](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT13)
 ### Issue 1
 14. [CT14 - Tentativa de cadastro de edital com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT14)
-15. [CT15 - Tentativa de cadastro de edital com data de submissão inválida](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT15)
-16. [CT16 - Tentativa de cadastro de edital com data de avaliação inválida](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CTX16)
+15. [CT15 - Tentativa de cadastro de edital com data de inicial da submissão depois da data final](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT15)
+16. [CT16 - Tentativa de cadastro de edital com data de avaliação inválida](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT16)
 17. [CT17 -  Edição de edital com sucesso](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT17)
 18. [CT18 - Listagem de editais na área administrativa](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT18)
 ### Issue 2
