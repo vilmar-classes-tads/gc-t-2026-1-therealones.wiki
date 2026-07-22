@@ -1,6 +1,6 @@
 **ID:** CT-07
 
-**Título:** Tentativa de cadastro de servidor com o nome vazio
+**Título:** Tentativa de cadastro de servidor com o e-mail vazio
 
 **Pré-condições:**
 
@@ -9,9 +9,9 @@
 
 **Dados:**
 
-* Nome: 
+* Nome: Rafael Beltrão
 * CPF: 111.111.111-11
-* E-mail: [rafael@gmail.com](mailto:rafael@gmail.com)
+* E-mail:
 * Senha: 1234@Rfa
 * Campus: Recife
 * Área de Formação: Ciência da Computação
@@ -19,5 +19,5 @@
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
-| 1     | Usuário preenche os dados obrigatórios do sistema com o nome vazio. | Os dados são preenchidos. |
-| 2     | O usuário clica no botão cadastrar | O sistema valida as informações, não realiza o cadastro, informa que "o cadastro não foi realizado, o nome é obrigatório!" e fica na página de cadastro. |
+| 1     | Usuário preenche os dados obrigatórios do sistema com o e-mail vazio. | Os dados são preenchidos. |
+| 2     | O usuário clica no botão cadastrar | O sistema valida as informações, não realiza o cadastro, informa que "o cadastro não foi realizado, o e-mail é obrigatório!" e fica na página de cadastro. |
