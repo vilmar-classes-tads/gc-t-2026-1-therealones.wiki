@@ -9,13 +9,13 @@ Pré-condições:
 
 **Dados:**
 
-Nome: Rafael Beltrão
-CPF: 111.111.111-11
-E-mail: [rafael@gmail.com](mailto:rafael@gmail.com)
-Senha: 1234@Rfa
-Campus:
-Área de Formação: Ciência da Computação
-Titulação: Doutorado
+* Nome: Rafael Beltrão
+* CPF: 111.111.111-11
+* E-mail: [rafael@gmail.com](mailto:rafael@gmail.com)
+* Senha: 1234@Rfa
+* Campus:
+* Área de Formação: Ciência da Computação
+* Titulação: Doutorado
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
