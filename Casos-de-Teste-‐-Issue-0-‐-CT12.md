@@ -1,4 +1,4 @@
-**ID:** CT-07
+**ID:** CT-12
 
 **Título:** Tentativa de cadastro de servidor com senha menor que 6 caracteres
 
