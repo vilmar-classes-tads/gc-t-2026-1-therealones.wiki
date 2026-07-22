@@ -1,4 +1,4 @@
-ID: CT-22
+**ID:** CT-22
 
 **Título:** Adicionar membro da equipe com dados válidos.
 
@@ -9,10 +9,10 @@ ID: CT-22
 
 **Dados:**
 
-* Nome
-* CPF
-* Função
-* Carga Horária (CH)
+* Nome: Igor Vitor
+* CPF: 111.111.111-11
+* Função: Desenvolvedor
+* Carga Horária (CH): 44 horas semanais
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
