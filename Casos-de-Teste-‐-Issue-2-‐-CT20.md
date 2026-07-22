@@ -14,4 +14,4 @@ ID: CT-20
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
-| 1     | O usuário clica no botão de editar projeto | O sistema bloqueia todas as edições em projetos com status diferente de correção |
+| 1     | O usuário clica no botão de editar projeto | O sistema bloqueia todas as edições em projetos com status diferente de correção, informa que "A edição de projetos só é permitida para projetos com status 'em correção'" |
