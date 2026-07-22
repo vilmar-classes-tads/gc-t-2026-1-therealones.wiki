@@ -7,6 +7,7 @@ Links diretos para os Casos de teste:
 4. [CT04 - Tentativa de cadastro de servidor com Nome vazio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT04)
 5. [CT05 - Tentativa de cadastro de servidor com CPF já existente](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT05)
 6. [CT06 - Tentativa de cadastro de servidor com E-mail já existente](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT06)
+7. [CT07 - Tentativa de cadastro de servidor com o nome vazio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT07)
 x. [CT - Tentativa de cadastro de servidor com senha menor que 6 caracteres](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT07)
 x. [CT - Cadastro de servidor com sucesso preenchendo campos opcionais](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT08)
 ### Issue 1
