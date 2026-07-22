@@ -1,6 +1,6 @@
-**ID:** CT-11
+**ID:** CT-16
 
-**Título:** Tentativa de cadastro de edital com data de avaliação inválida
+**Título:** Tentativa de cadastro de edital com data de avaliação inicial maior que a final
 
 **Pré-condições:**
 
