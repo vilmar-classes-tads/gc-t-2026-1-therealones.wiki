@@ -10,16 +10,16 @@ ID: CT-21
 
 **Dados:**
 
-* Título
-* Resumo
-* Palavra chave
-* Público-alvo
-* Área Temática
-* Campus
-* Seleção de ODS
-* Aceitar termos de compromisso
+* Título: IrrigueCerto uma arquitetura PWA para a classificação hidroquímica e processamento em lote de dados de irrigação
+* Resumo: Ajuda na avaliação da qualidade da água para irrigação com foco em pessoas com menos conhecimentos sobre hidroquímica
+* Palavra chave: Classificação hidroquímica, Irrigação, Agricultura Sustentável, PWA, Processamento em Lote
+* Público-alvo: Trabalhadores rurais
+* Área Temática: Agricultura
+* Campus: Recife
+* Seleção de ODS: 2 e 6
+* Aceitar termos de compromisso: Sim
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
 | 1     | Usuário preenche todos os campos obrigatórios e opcionais do formulário. | Os dados são preenchidos. |
-| 2     | O usuário clica no botão concluído | O sistema valida as informações, confirmar e informa que "a edição foi realizado com sucesso"|
+| 2     | O usuário clica no botão concluído | O sistema valida as informações, confirmar e informa ao usuário que "a edição foi realizada com sucesso"|
