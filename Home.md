@@ -22,14 +22,14 @@ Links diretos para os Casos de teste:
 18. [CT18 - Listagem de editais na área administrativa](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT18)
 ### Issue 2
 19. [CT19 -  Permitir que coordenadores submetam novos projetos com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT19)
-20. [CT20 - Bloquear a edição de projetos já cadastrados](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT15)
-21. [CT21 - Edição de projetos já submetidos com o status de correção](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT16)
+20. [CT20 - Bloquear a edição de projetos já cadastrados](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT20)
+21. [CT21 - Edição de projetos já submetidos com o status de correção](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT21)
 ### Issue 3
-22. [CT22 - Adicionar membro da equipe com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT17)
-23. [CT23 - Remover membro existente da equipe](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT18)
-24. [CT24 - Adicionar plano de trabalho para bolsistas/voluntários até o limite máximo permitido (4 planos)](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT19)
-25. [CT25 - Tentativa de adicionar o 5º plano de trabalho excedendo o limite da regra de negócio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT20)
-26. [CT26 - Validação de campos obrigatórios ao adicionar membro da equipe.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT21)
+22. [CT22 - Adicionar membro da equipe com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT22)
+23. [CT23 - Remover membro existente da equipe](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT23)
+24. [CT24 - Adicionar plano de trabalho para bolsistas/voluntários até o limite máximo permitido (4 planos)](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT24)
+25. [CT25 - Tentativa de adicionar o 5º plano de trabalho excedendo o limite da regra de negócio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT25)
+26. [CT26 - Validação de campos obrigatórios ao adicionar membro da equipe.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT26)
 ### Issue 4
 27. [CT27 - Visualizar todos os projetos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT27)
 28. [CT28 - Visualizar por filtro](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT28)
