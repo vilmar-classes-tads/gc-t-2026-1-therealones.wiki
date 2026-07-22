@@ -21,7 +21,7 @@ Links diretos para os Casos de teste:
 17. [CT17 -  Edição de edital com sucesso](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT17)
 18. [CT18 - Listagem de editais na área administrativa](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT18)
 ### Issue 2
-19. [CT19 -  Permitir que coordenadores submetam novos projetos ou editem rascunhos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT14)
+19. [CT19 -  Permitir que coordenadores submetam novos projetos ou editem rascunhos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT19)
 20. [CT20 - Bloquear a edição de projetos já cadastrados](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT15)
 21. [CT21 - Edição de projetos já submetidos com o status de correção](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT16)
 ### Issue 3
