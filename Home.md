@@ -11,7 +11,7 @@ Links diretos para os Casos de teste:
 8. [CT08 - Tentativa de cadastro de servidor com a Senha vazia](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT08)
 9. [CT09 - Tentativa de cadastro de servidor com campus vazio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT09)
 10. [CT10 - Tentativa de cadastro de servidor com a Área de Formação vazia](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT10)
-11. [CT11 - Tentativa de cadastro de servidor com a Titulação vazia]
+11. [CT11 - Tentativa de cadastro de servidor com a Titulação vazia](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT11)
 12. [CT12 - Tentativa de cadastro de servidor com senha menor que 6 caracteres](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT07)
 13. [CT13 - Cadastro de servidor com sucesso preenchendo campos opcionais](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT08)
 ### Issue 1
