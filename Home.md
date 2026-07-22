@@ -31,7 +31,7 @@ Links diretos para os Casos de teste:
 25. [CT25 - Tentativa de adicionar o 5º plano de trabalho excedendo o limite da regra de negócio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT20)
 26. [CT26 - Validação de campos obrigatórios ao adicionar membro da equipe.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT21)
 ### Issue 4
-27. [CT27 - Visualizar todos os projetos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT21)
-28. [CT28 - Visualizar por filtro](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT22)
-29. [CT29 - Visualização do Gestor/Diretor](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT24)
-30. [CT30 - Download de arquivos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT25)
+27. [CT27 - Visualizar todos os projetos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT27)
+28. [CT28 - Visualizar por filtro](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT28)
+29. [CT29 - Visualização do Gestor/Diretor](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT29)
+30. [CT30 - Download de arquivos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT30)
