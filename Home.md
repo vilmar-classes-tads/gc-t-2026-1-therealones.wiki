@@ -1,7 +1,7 @@
 Links diretos para os Casos de teste:
 
 ### Issue 0
-1. [CT01 - Tentativa de cadastro de servidor com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0)
+1. [CT01 - Tentativa de cadastro de servidor com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT01)
 2. [CT02 - Tentativa de cadastro de servidor com CPF errado](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT02)
 3. [CT03 - Tentativa de cadastro de servidor com CPF vazio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT03)
 4. [CT04 - Tentativa de cadastro de servidor com Nome vazio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT04)
@@ -12,8 +12,8 @@ Links diretos para os Casos de teste:
 9. [CT09 - Tentativa de cadastro de servidor com campus vazio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT09)
 10. [CT10 - Tentativa de cadastro de servidor com a Área de Formação vazia](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT10)
 11. [CT11 - Tentativa de cadastro de servidor com a Titulação vazia](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT11)
-12. [CT12 - Tentativa de cadastro de servidor com senha menor que 6 caracteres](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT07)
-13. [CT13 - Cadastro de servidor com sucesso preenchendo campos opcionais](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT08)
+12. [CT12 - Tentativa de cadastro de servidor com senha menor que 6 caracteres](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT12)
+13. [CT13 - Cadastro de servidor com sucesso preenchendo campos opcionais](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT13)
 ### Issue 1
 14. [CT14 - Cadastro de edital com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT09)
 15. [CT15 - Tentativa de cadastro de edital com data de submissão inválida](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT10)
