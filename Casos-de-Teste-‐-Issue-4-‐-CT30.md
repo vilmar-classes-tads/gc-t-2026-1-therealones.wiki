@@ -1,8 +1,8 @@
-id: CT-25
+**ID:** CT-30
 
 **Título:** Download de arquivos
 
-Pré-condições:
+**Pré-condições:**
 
 * O sistema deve estar acessível
 * O usuário está na tela de home
