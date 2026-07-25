@@ -1,4 +1,4 @@
-ID: CT-26
+ID: CT-28
 
 **Título:** Validação de campos obrigatórios ao adicionar membro da equipe.
 
