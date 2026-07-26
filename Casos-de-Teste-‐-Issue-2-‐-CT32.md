@@ -1,4 +1,4 @@
-ID: CT-30
+ID: CT-32
 
 **Título:** Permitir que coordenadores submetam novos projetos com dados válidos
 
