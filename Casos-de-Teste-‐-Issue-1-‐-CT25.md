@@ -12,10 +12,10 @@
 * Título: Edital Tecnologia e Inovação
 * Número: 08
 * Ano: 2026
-* Data Fim Submissão: [Vazio]
+* Data Fim Submissão: Vazio
 * Demais Datas: Válidas
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
 | 1     | Administrador deixa a Data de Fim da Submissão em branco e preenche o restante. | O campo permanece em branco. |
-| 2     | O Administrador clica em salvar/cadastrar. | O sistema impede a ação e exibe mensagem de erro referente ao campo obrigatório ausente. |
+| 2     | O Administrador clica em cadastrar. | O sistema impede a ação e exibe mensagem de erro referente ao campo obrigatório ausente. |
