@@ -10,10 +10,10 @@
 
 **Dados:**
 
-* Título: [Apagado / Vazio]
+* Título: Apagado / vazio
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
-| 1     | Administrador clica em "Editar" em um edital existente. | A tela de edição carrega os dados atuais. |
+| 1     | Administrador clica em Editar em um edital existente. | A tela de edição carrega os dados atuais. |
 | 2     | O Administrador apaga todo o conteúdo do campo Título. | O campo Título fica em branco. |
-| 3     | O Administrador clica em salvar/atualizar. | O sistema impede a atualização, retém as demais informações e exibe alerta de campo obrigatório. |
+| 3     | O Administrador clica em salvar. | O sistema impede a atualização, mantém as demais informações e exibe alerta de campo obrigatório. |
