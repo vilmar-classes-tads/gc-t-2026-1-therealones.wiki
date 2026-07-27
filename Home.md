@@ -54,8 +54,9 @@ Links diretos para os Casos de teste:
 48. [CT48 - Adicionar plano de trabalho para bolsistas/voluntários até o limite máximo permitido (4 planos)](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT48)
 49. [CT49 - Tentativa de adicionar o 5º plano de trabalho excedendo o limite da regra de negócio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT49)
 50. [CT50 - Validação de campos obrigatórios ao adicionar membro da equipe.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT50)
+51. [CT51 - ]()
 ### Issue 4
-51. [CT51 - Visualizar todos os projetos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT51)
-52. [CT52 - Visualizar por filtro](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT52)
-53. [CT53 - Visualização do Gestor/Diretor](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT53)
-54. [CT54 - Download de arquivos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-4-%E2%80%90-CT54)
+51. [CT51 - Visualizar todos os projetos]()
+52. [CT52 - Visualizar por filtro]()
+53. [CT53 - Visualização do Gestor/Diretor]()
+54. [CT54 - Download de arquivos]()
