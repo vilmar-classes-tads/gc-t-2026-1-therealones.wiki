@@ -54,7 +54,10 @@ Links diretos para os Casos de teste:
 48. [CT48 - Adicionar plano de trabalho para bolsistas/voluntários até o limite máximo permitido (4 planos)](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT48)
 49. [CT49 - Tentativa de adicionar o 5º plano de trabalho excedendo o limite da regra de negócio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT49)
 50. [CT50 - Validação de campos obrigatórios ao adicionar membro da equipe.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT50)
-51. [CT51 - ]()
+51. [CT51 - Tentativa de adicionar membro da equipe com nome vazio.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT51)
+52. [CT52 - Tentativa de adicionar membro da equipe com CPF vazio.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT52)
+53. [CT53 - Tentativa de adicionar membro da equipe com função vazia.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT53)
+54. [CT54 - Tentativa de adicionar membro da equipe com carga horária vazia.](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-3-%E2%80%90-CT54)
 ### Issue 4
 51. [CT51 - Visualizar todos os projetos]()
 52. [CT52 - Visualizar por filtro]()
