@@ -10,7 +10,7 @@
 
 **Dados:**
 
-* Resumo: [Apagado / Vazio]
+* Resumo: Vazio
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :---- | :---------- | :----------------- |
