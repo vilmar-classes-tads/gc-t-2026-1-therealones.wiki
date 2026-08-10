@@ -32,7 +32,7 @@ Links diretos para os Casos de teste:
 28. [CT28 -  Tentativa de edição de edital apagando campo obrigatório (Título)](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT28)
 29. [CT29 - Tentativa de edição de edital inserindo intervalo de datas inválido](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT29)
 ### Issue 2
-30. [CT30 -  Permitir que coordenadores submetam novos projetos com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT21)
+30. [CT30 -  Permitir que coordenadores submetam novos projetos com dados válidos](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT30)
 31. [CT31 - Bloquear a edição de projetos já cadastrados](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT31)
 32. [CT32 - Edição de projetos já submetidos com o status de correção](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT32)
 33. [CT33 - Tentativa de submissão de projeto com Título vazio](https://github.com/vilmar-classes-tads/gc-t-2026-1-therealones/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT33)
